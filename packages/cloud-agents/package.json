@@ -120,7 +120,7 @@
     "dompurify": "3.4.17",
     "jsdom": "26.1.0",
     "jszip": "^3.10.1",
-    "mammoth": "^1.11.0",
+    "mammoth": "^1.12.3",
     "pdfjs-dist": "^6.2.108",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.2/xlsx-0.20.2.tgz",
     "zod": "^4.6.6"
